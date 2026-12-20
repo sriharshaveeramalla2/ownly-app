@@ -1,0 +1,142 @@
+.soup-container {
+  padding: 30px;
+  text-align: center;
+  background: #fff8e1;
+  min-height: 100vh;
+}
+.soup-container h2 {
+  color: #e65100;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.soup-container > p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+.soup-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.soup-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  text-align: left;
+  transition: 0.3s;
+}
+.soup-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+.soup-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.soup-info {
+  padding: 15px;
+}
+.soup-info h3 {
+  color: #222;
+  margin: 5px 0;
+}
+.food-rating {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  margin: 6px 0;
+  color: #666;
+  font-weight: 500;
+}
+.star {
+  background: #e8f5e9;
+  color: #1a7f37;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 800;
+}
+.rating-text {
+  color: #888;
+}
+.soup-category {
+  color: #e65100;
+  font-size: 13px;
+  font-weight: bold;
+}
+.soup-info p {
+  color: #666;
+  font-size: 14px;
+  min-height: 40px;
+  line-height: 1.5;
+}
+.soup-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.soup-bottom h3 {
+  color: #e65100;
+  font-size: 20px;
+}
+.soup-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 12px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.soup-actions > button {
+  background: #e65100;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.soup-actions > button:hover {
+  background: #bf360c;
+}
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.quantity-controls button {
+  background: #e65100;
+  color: white;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.quantity-controls button:hover {
+  background: #bf360c;
+}
+.quantity-controls span {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  min-width: 15px;
+  text-align: center;
+}
+@media (max-width: 1000px) {
+  .soup-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 700px) {
+  .soup-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 450px) {
+  .soup-container { padding: 15px; }
+  .soup-grid { grid-template-columns: 1fr; }
+}

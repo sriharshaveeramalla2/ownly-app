@@ -1,0 +1,142 @@
+.nonveg-container {
+  padding: 30px;
+  text-align: center;
+  background: #fff5f5;
+  min-height: 100vh;
+}
+.nonveg-container h2 {
+  color: #b71c1c;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.nonveg-container > p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+.nonveg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.nonveg-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  text-align: left;
+  transition: 0.3s;
+}
+.nonveg-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+.nonveg-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.nonveg-info {
+  padding: 15px;
+}
+.nonveg-info h3 {
+  color: #222;
+  margin: 5px 0;
+}
+.food-rating {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  margin: 6px 0;
+  color: #666;
+  font-weight: 500;
+}
+.star {
+  background: #e8f5e9;
+  color: #1a7f37;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 800;
+}
+.rating-text {
+  color: #888;
+}
+.nonveg-category {
+  color: #b71c1c;
+  font-size: 13px;
+  font-weight: bold;
+}
+.nonveg-info p {
+  color: #666;
+  font-size: 14px;
+  min-height: 40px;
+  line-height: 1.5;
+}
+.nonveg-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nonveg-bottom h3 {
+  color: #b71c1c;
+  font-size: 20px;
+}
+.nonveg-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 12px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.nonveg-actions > button {
+  background: #b71c1c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.nonveg-actions > button:hover {
+  background: #7f0000;
+}
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.quantity-controls button {
+  background: #b71c1c;
+  color: white;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.quantity-controls button:hover {
+  background: #7f0000;
+}
+.quantity-controls span {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  min-width: 15px;
+  text-align: center;
+}
+@media (max-width: 1000px) {
+  .nonveg-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 700px) {
+  .nonveg-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 450px) {
+  .nonveg-container { padding: 15px; }
+  .nonveg-grid { grid-template-columns: 1fr; }
+}
